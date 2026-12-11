@@ -1,6 +1,11 @@
 {
-  "generated": "2026-12-04T13:13:10+00:00",
+  "generated": "2026-12-11T13:58:00+00:00",
   "weeks": [
+    {
+      "week": "2026-W50",
+      "benign_url": "https://report.lcchema.cc/benign-2026-W50.html",
+      "malignant_url": "https://report.lcchema.cc/malignant-2026-W50.html"
+    },
     {
       "week": "2026-W49",
       "benign_url": "https://report.lcchema.cc/benign-2026-W49.html",
@@ -10,11 +15,6 @@
       "week": "2026-W48",
       "benign_url": "https://report.lcchema.cc/benign-2026-W48.html",
       "malignant_url": "https://report.lcchema.cc/malignant-2026-W48.html"
-    },
-    {
-      "week": "2026-W47",
-      "benign_url": "https://report.lcchema.cc/benign-2026-W47.html",
-      "malignant_url": "https://report.lcchema.cc/malignant-2026-W47.html"
     }
   ]
 }
